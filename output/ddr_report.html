@@ -1,0 +1,135 @@
+
+    <!DOCTYPE html>
+    <html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>Detailed Diagnostic Report (DDR)</title>
+        <style>
+            * { margin: 0; padding: 0; box-sizing: border-box; }
+            body { font-family: 'Segoe UI', Tahoma, Geneva, sans-serif; background: #f5f5f5; color: #333; line-height: 1.6; }
+            .container { max-width: 1200px; margin: 0 auto; padding: 20px; background: white; box-shadow: 0 0 15px rgba(0,0,0,0.1); }
+            header { text-align: center; border-bottom: 4px solid #2c3e50; padding: 30px 0 20px; margin-bottom: 30px; }
+            h1 { color: #2c3e50; font-size: 2.5em; margin-bottom: 10px; }
+            .meta { color: #7f8c8d; font-size: 0.95em; }
+            section { margin-bottom: 40px; padding-bottom: 20px; border-bottom: 1px solid #ecf0f1; }
+            section:last-child { border-bottom: none; }
+            h2 { color: #2c3e50; font-size: 1.8em; margin-bottom: 20px; padding-bottom: 10px; border-bottom: 3px solid #3498db; }
+            h3 { color: #34495e; font-size: 1.3em; margin-top: 20px; margin-bottom: 15px; }
+            .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 15px; margin-bottom: 20px; }
+            .card { background: #f8f9fa; padding: 15px; border-radius: 5px; border-left: 4px solid #3498db; }
+            .card label { font-weight: bold; color: #2c3e50; display: block; margin-bottom: 8px; }
+            .card value { color: #555; display: block; font-size: 1.05em; }
+            .area { background: #f8f9fa; padding: 15px; margin-bottom: 15px; border-radius: 5px; border-left: 4px solid #e74c3c; }
+            .severity { padding: 8px 12px; border-radius: 3px; display: inline-block; font-weight: bold; margin-bottom: 10px; }
+            .severity-critical { background: #fadbd8; color: #c0392b; }
+            .severity-high { background: #f9e79f; color: #d68910; }
+            .severity-moderate { background: #d5f4e6; color: #0e6251; }
+            .severity-low { background: #d5f4e6; color: #0e6251; }
+            .findings { margin-left: 20px; }
+            .findings li { margin-bottom: 8px; }
+            .root-cause { background: #eaf2f8; padding: 15px; border-radius: 5px; border-left: 4px solid #2980b9; margin-bottom: 15px; }
+            .root-cause label { font-weight: bold; color: #2c3e50; display: block; margin-bottom: 5px; }
+            .recommendation { background: #eafaf1; padding: 12px; margin-bottom: 10px; border-radius: 5px; border-left: 4px solid #27ae60; }
+            .rec-category { font-weight: bold; color: #27ae60; margin-top: 15px; margin-bottom: 10px; font-size: 1.05em; }
+            .warning { background: #fff3cd; border: 1px solid #ffc107; color: #856404; padding: 15px; border-radius: 5px; margin-bottom: 15px; }
+            .warning li { margin-bottom: 5px; }
+            footer { text-align: center; color: #7f8c8d; padding-top: 20px; border-top: 1px solid #ecf0f1; margin-top: 30px; }
+            .print-btn { background: #3498db; color: white; padding: 10px 20px; border: none; border-radius: 5px; cursor: pointer; margin-bottom: 20px; font-size: 1em; }
+            .print-btn:hover { background: #2980b9; }
+            @media print { body { background: white; } .print-btn { display: none; } }
+        </style>
+    </head>
+    <body>
+        <div class="container">
+            <header>
+                <h1>DETAILED DIAGNOSTIC REPORT (DDR)</h1>
+                <div class="meta">
+    <p>Property: Flat (11 Floors) | Inspection Date: 27.09.2022</p><p>Overall Score: 85.71% | Condition: Requires Attention</p><p>Generated: 2026-04-25T03:28:53.515679</p>
+                </div>
+                <button class="print-btn" onclick="window.print()">Print Report</button>
+            </header>
+            
+            <section>
+                <h2>1. Property Issue Summary</h2>
+                <div class="grid">
+    <div class="card"><label>Property Type</label><value>Flat (11 Floors)</value></div><div class="card"><label>Inspection Date</label><value>27.09.2022</value></div><div class="card"><label>Overall Score</label><value>85.71%</value></div><div class="card"><label>Overall Condition</label><value>Requires Attention</value></div><div class="card"><label>Total Issues Identified</label><value>7</value></div><div class="card"><label>Critical Areas</label><value>['Common Bedroom', 'Master Bedroom', 'Parking Area', 'Common Bathroom']</value></div><div class="card"><label>Property Age</label><value>Not Available</value></div><div class="card"><label>Inspected By</label><value>Krushna & Mahesh</value></div>
+                </div>
+            </section>
+            
+            <section>
+                <h2>2. Area-wise Observations</h2>
+    
+                <div class="area">
+                    <h3>HALL</h3>
+                    <span class="severity severity-low">Low</span>
+                    <p><strong>Reasoning:</strong> Minor moisture or surface-level issues detected</p>
+        <p><strong>Negative Findings:</strong></p><ul class='findings'><li>Skirting level dampness observed</li></ul><p><strong>Positive Findings:</strong></p><ul class='findings'><li>Some areas remain dry</li></ul><p><strong>Associated Images:</strong> Photo_1, Photo_2, Photo_3, Photo_4, Photo_5 (+2 more)</p></div>
+                <div class="area">
+                    <h3>COMMON BEDROOM</h3>
+                    <span class="severity severity-high">High</span>
+                    <p><strong>Reasoning:</strong> Significant structural or water-related issues identified</p>
+        <p><strong>Negative Findings:</strong></p><ul class='findings'><li>Skirting level dampness observed</li></ul><p><strong>Positive Findings:</strong></p><ul class='findings'><li>Structural integrity intact</li></ul><p><strong>Associated Images:</strong> Photo_12, Photo_13, Photo_14</p></div>
+                <div class="area">
+                    <h3>MASTER BEDROOM</h3>
+                    <span class="severity severity-critical">Critical</span>
+                    <p><strong>Reasoning:</strong> Multiple critical issues including structural concerns detected</p>
+        <p><strong>Negative Findings:</strong></p><ul class='findings'><li>Skirting level dampness</li><li>Wall surface dampness with efflorescence</li></ul><p><strong>Positive Findings:</strong></p><ul class='findings'><li>No major structural cracks</li></ul><p><strong>Associated Images:</strong> Photo_20, Photo_21, Photo_22, Photo_23, Photo_24 (+1 more)</p></div>
+                <div class="area">
+                    <h3>KITCHEN</h3>
+                    <span class="severity severity-low">Low</span>
+                    <p><strong>Reasoning:</strong> Minor moisture or surface-level issues detected</p>
+        <p><strong>Negative Findings:</strong></p><ul class='findings'><li>Skirting level dampness observed</li></ul><p><strong>Positive Findings:</strong></p><ul class='findings'><li>Kitchen fixtures intact</li></ul><p><strong>Associated Images:</strong> Photo_31, Photo_32</p></div>
+                <div class="area">
+                    <h3>MASTER BEDROOM BATHROOM</h3>
+                    <span class="severity severity-low">Low</span>
+                    <p><strong>Reasoning:</strong> Minor moisture or surface-level issues detected</p>
+        <p><strong>Negative Findings:</strong></p><ul class='findings'><li>Tile hollowness detected</li><li>Plumbing issues</li><li>Joint degradation</li></ul><p><strong>Positive Findings:</strong></p><ul class='findings'><li>Bathroom fixtures functional</li></ul><p><strong>Associated Images:</strong> Photo_26, Photo_27, Photo_28, Photo_29, Photo_30</p></div>
+                <div class="area">
+                    <h3>PARKING AREA</h3>
+                    <span class="severity severity-high">High</span>
+                    <p><strong>Reasoning:</strong> Significant structural or water-related issues identified</p>
+        <p><strong>Negative Findings:</strong></p><ul class='findings'><li>Seepage observed at ceiling below flat</li><li>Water infiltration from above</li></ul><p><strong>Positive Findings:</strong></p><ul class='findings'><li>Structure otherwise sound</li></ul><p><strong>Associated Images:</strong> Photo_49, Photo_50, Photo_51, Photo_52</p></div>
+                <div class="area">
+                    <h3>COMMON BATHROOM</h3>
+                    <span class="severity severity-high">High</span>
+                    <p><strong>Reasoning:</strong> Significant structural or water-related issues identified</p>
+        <p><strong>Negative Findings:</strong></p><ul class='findings'><li>Ceiling dampness observed</li><li>Electrical outlet leakage</li><li>Tile joint opening</li><li>Tile hollowness</li></ul><p><strong>Positive Findings:</strong></p><ul class='findings'><li>Plumbing system partially functional</li></ul><p><strong>Associated Images:</strong> Photo_8, Photo_9, Photo_10, Photo_11, Photo_15 (+14 more)</p></div>
+            </section>
+            
+            <section>
+                <h2>3. Probable Root Cause Analysis</h2>
+    
+                <div class="root-cause">
+                    <label>Primary Cause</label>
+                    <p>Water infiltration due to compromised waterproofing and/or structural sealing</p>
+                </div>
+                <div class="root-cause">
+                    <label>Confidence Level</label>
+                    <p>High</p>
+                </div>
+    <h3>Secondary Causes</h3><ul class='findings'><li>Concealed plumbing leakage</li><li>Damaged tile grout and joint sealing</li><li>External wall cracks and openings</li></ul><h3>Contributing Factors</h3><ul class='findings'><li>Moisture detected across 5 areas</li><li>Tile joint degradation observed in bathrooms</li><li>Potential age-related deterioration of building envelope</li></ul>
+            </section>
+            
+            <section>
+                <h2>5. Recommended Actions</h2>
+    <div class="rec-category">IMMEDIATE</div><div class="recommendation">URGENT: Conduct detailed structural assessment of Master Bedroom</div><div class="recommendation">Identify and stop water infiltration source in Master Bedroom</div><div class="recommendation">Hire licensed contractor for emergency repairs in Master Bedroom</div><div class="rec-category">WITHIN 30 DAYS</div><div class="recommendation">Regrout and reseal bathroom tiles in Common Bedroom</div><div class="recommendation">Inspect concealed plumbing in Common Bedroom for leakage points</div><div class="recommendation">Schedule comprehensive repair plan for Parking Area</div><div class="recommendation">Regrout and reseal bathroom tiles in Common Bathroom</div><div class="recommendation">Inspect concealed plumbing in Common Bathroom for leakage points</div><div class="recommendation">Replace hollow/loose tiles in Common Bathroom</div><div class="rec-category">PREVENTIVE</div><div class="recommendation">Establish regular maintenance schedule for bathrooms and wet areas</div><div class="recommendation">Monitor tile grout conditions quarterly</div><div class="recommendation">Check concealed plumbing for early signs of leakage</div><div class="recommendation">Seal external wall cracks proactively</div><div class="recommendation">Improve ventilation in moisture-prone areas</div>
+            </section>
+    
+            <section>
+                <h2>7. Missing or Unclear Information</h2>
+                <div class="warning">
+                    <ul>
+        <li>Property age not provided in inspection report</li><li>Detailed checklist items not fully documented</li><li>External structural inspection details limited</li>
+                    </ul>
+                </div>
+            </section>
+        
+            <footer>
+                <p>This Detailed Diagnostic Report (DDR) was generated automatically by the AI-powered DDR Generator system.</p>
+                <p>For inquiries, please contact the property assessment team.</p>
+            </footer>
+        </div>
+    </body>
+    </html>
+    

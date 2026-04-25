@@ -1,0 +1,249 @@
+{
+  "report_generated_at": "2026-04-25T03:28:53.515679",
+  "report_version": "1.0",
+  "1_property_issue_summary": {
+    "property_type": "Flat (11 Floors)",
+    "inspection_date": "27.09.2022",
+    "overall_score": "85.71%",
+    "overall_condition": "Requires Attention",
+    "total_issues_identified": 7,
+    "critical_areas": [
+      "Common Bedroom",
+      "Master Bedroom",
+      "Parking Area",
+      "Common Bathroom"
+    ],
+    "property_age": "Not Available",
+    "inspected_by": "Krushna & Mahesh"
+  },
+  "2_area_wise_observations": {
+    "Hall": {
+      "negative_findings": [
+        "Skirting level dampness observed"
+      ],
+      "positive_findings": [
+        "Some areas remain dry"
+      ],
+      "severity": "Low",
+      "severity_reasoning": "Minor moisture or surface-level issues detected",
+      "associated_images": [
+        "Photo_1",
+        "Photo_2",
+        "Photo_3",
+        "Photo_4",
+        "Photo_5",
+        "Photo_6",
+        "Photo_7"
+      ],
+      "thermal_data": "Not Available"
+    },
+    "Common Bedroom": {
+      "negative_findings": [
+        "Skirting level dampness observed"
+      ],
+      "positive_findings": [
+        "Structural integrity intact"
+      ],
+      "severity": "High",
+      "severity_reasoning": "Significant structural or water-related issues identified",
+      "associated_images": [
+        "Photo_12",
+        "Photo_13",
+        "Photo_14"
+      ],
+      "thermal_data": "Not Available"
+    },
+    "Master Bedroom": {
+      "negative_findings": [
+        "Skirting level dampness",
+        "Wall surface dampness with efflorescence"
+      ],
+      "positive_findings": [
+        "No major structural cracks"
+      ],
+      "severity": "Critical",
+      "severity_reasoning": "Multiple critical issues including structural concerns detected",
+      "associated_images": [
+        "Photo_20",
+        "Photo_21",
+        "Photo_22",
+        "Photo_23",
+        "Photo_24",
+        "Photo_25"
+      ],
+      "thermal_data": "Not Available"
+    },
+    "Kitchen": {
+      "negative_findings": [
+        "Skirting level dampness observed"
+      ],
+      "positive_findings": [
+        "Kitchen fixtures intact"
+      ],
+      "severity": "Low",
+      "severity_reasoning": "Minor moisture or surface-level issues detected",
+      "associated_images": [
+        "Photo_31",
+        "Photo_32"
+      ],
+      "thermal_data": "Not Available"
+    },
+    "Master Bedroom Bathroom": {
+      "negative_findings": [
+        "Tile hollowness detected",
+        "Plumbing issues",
+        "Joint degradation"
+      ],
+      "positive_findings": [
+        "Bathroom fixtures functional"
+      ],
+      "severity": "Low",
+      "severity_reasoning": "Minor moisture or surface-level issues detected",
+      "associated_images": [
+        "Photo_26",
+        "Photo_27",
+        "Photo_28",
+        "Photo_29",
+        "Photo_30"
+      ],
+      "thermal_data": "Not Available"
+    },
+    "Parking Area": {
+      "negative_findings": [
+        "Seepage observed at ceiling below flat",
+        "Water infiltration from above"
+      ],
+      "positive_findings": [
+        "Structure otherwise sound"
+      ],
+      "severity": "High",
+      "severity_reasoning": "Significant structural or water-related issues identified",
+      "associated_images": [
+        "Photo_49",
+        "Photo_50",
+        "Photo_51",
+        "Photo_52"
+      ],
+      "thermal_data": "Not Available"
+    },
+    "Common Bathroom": {
+      "negative_findings": [
+        "Ceiling dampness observed",
+        "Electrical outlet leakage",
+        "Tile joint opening",
+        "Tile hollowness"
+      ],
+      "positive_findings": [
+        "Plumbing system partially functional"
+      ],
+      "severity": "High",
+      "severity_reasoning": "Significant structural or water-related issues identified",
+      "associated_images": [
+        "Photo_8",
+        "Photo_9",
+        "Photo_10",
+        "Photo_11",
+        "Photo_15",
+        "Photo_16",
+        "Photo_17",
+        "Photo_18",
+        "Photo_19",
+        "Photo_53",
+        "Photo_54",
+        "Photo_55",
+        "Photo_58",
+        "Photo_59",
+        "Photo_60",
+        "Photo_61",
+        "Photo_62",
+        "Photo_63",
+        "Photo_64"
+      ],
+      "thermal_data": "Not Available"
+    }
+  },
+  "3_probable_root_cause": {
+    "primary_cause": "Water infiltration due to compromised waterproofing and/or structural sealing",
+    "secondary_causes": [
+      "Concealed plumbing leakage",
+      "Damaged tile grout and joint sealing",
+      "External wall cracks and openings"
+    ],
+    "contributing_factors": [
+      "Moisture detected across 5 areas",
+      "Tile joint degradation observed in bathrooms",
+      "Potential age-related deterioration of building envelope"
+    ],
+    "confidence_level": "High"
+  },
+  "4_severity_assessment": {
+    "Hall": {
+      "level": "Low",
+      "reasoning": "Minor moisture or surface-level issues detected"
+    },
+    "Common Bedroom": {
+      "level": "High",
+      "reasoning": "Significant structural or water-related issues identified"
+    },
+    "Master Bedroom": {
+      "level": "Critical",
+      "reasoning": "Multiple critical issues including structural concerns detected"
+    },
+    "Kitchen": {
+      "level": "Low",
+      "reasoning": "Minor moisture or surface-level issues detected"
+    },
+    "Master Bedroom Bathroom": {
+      "level": "Low",
+      "reasoning": "Minor moisture or surface-level issues detected"
+    },
+    "Parking Area": {
+      "level": "High",
+      "reasoning": "Significant structural or water-related issues identified"
+    },
+    "Common Bathroom": {
+      "level": "High",
+      "reasoning": "Significant structural or water-related issues identified"
+    }
+  },
+  "5_recommended_actions": {
+    "immediate": [
+      "URGENT: Conduct detailed structural assessment of Master Bedroom",
+      "Identify and stop water infiltration source in Master Bedroom",
+      "Hire licensed contractor for emergency repairs in Master Bedroom"
+    ],
+    "within_30_days": [
+      "Regrout and reseal bathroom tiles in Common Bedroom",
+      "Inspect concealed plumbing in Common Bedroom for leakage points",
+      "Schedule comprehensive repair plan for Parking Area",
+      "Regrout and reseal bathroom tiles in Common Bathroom",
+      "Inspect concealed plumbing in Common Bathroom for leakage points",
+      "Replace hollow/loose tiles in Common Bathroom"
+    ],
+    "within_90_days": [],
+    "preventive": [
+      "Establish regular maintenance schedule for bathrooms and wet areas",
+      "Monitor tile grout conditions quarterly",
+      "Check concealed plumbing for early signs of leakage",
+      "Seal external wall cracks proactively",
+      "Improve ventilation in moisture-prone areas"
+    ]
+  },
+  "6_additional_notes": {
+    "previous_structural_audit": "No",
+    "previous_repair_work": "No",
+    "thermal_imaging": {
+      "total_thermal_scans": 16,
+      "average_hotspot_temp": "Not Available",
+      "average_coldspot_temp": "Not Available",
+      "temperature_range": "N/A°C - N/A°C",
+      "device_used": "GTC 400 C Professional"
+    },
+    "data_quality_notes": "Inspection and thermal data integrated successfully"
+  },
+  "7_missing_or_unclear_information": [
+    "Property age not provided in inspection report",
+    "Detailed checklist items not fully documented",
+    "External structural inspection details limited"
+  ]
+}

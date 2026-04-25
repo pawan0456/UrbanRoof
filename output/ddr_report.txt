@@ -1,0 +1,195 @@
+================================================================================
+DETAILED DIAGNOSTIC REPORT (DDR)
+================================================================================
+Generated: 2026-04-25T03:28:53.515679
+
+
+================================================================================
+1. PROPERTY ISSUE SUMMARY
+================================================================================
+Property Type: Flat (11 Floors)
+Inspection Date: 27.09.2022
+Overall Score: 85.71%
+Overall Condition: Requires Attention
+Total Issues Identified: 7
+Critical Areas: ['Common Bedroom', 'Master Bedroom', 'Parking Area', 'Common Bathroom']
+Property Age: Not Available
+Inspected By: Krushna & Mahesh
+
+================================================================================
+2. AREA-WISE OBSERVATIONS
+================================================================================
+
+HALL
+----------------------------------------
+Severity Level: Low
+Reasoning: Minor moisture or surface-level issues detected
+
+Negative Findings:
+  • Skirting level dampness observed
+
+Positive Findings:
+  • Some areas remain dry
+
+Associated Images: Photo_1, Photo_2, Photo_3, Photo_4, Photo_5, Photo_6, Photo_7
+
+COMMON BEDROOM
+----------------------------------------
+Severity Level: High
+Reasoning: Significant structural or water-related issues identified
+
+Negative Findings:
+  • Skirting level dampness observed
+
+Positive Findings:
+  • Structural integrity intact
+
+Associated Images: Photo_12, Photo_13, Photo_14
+
+MASTER BEDROOM
+----------------------------------------
+Severity Level: Critical
+Reasoning: Multiple critical issues including structural concerns detected
+
+Negative Findings:
+  • Skirting level dampness
+  • Wall surface dampness with efflorescence
+
+Positive Findings:
+  • No major structural cracks
+
+Associated Images: Photo_20, Photo_21, Photo_22, Photo_23, Photo_24, Photo_25
+
+KITCHEN
+----------------------------------------
+Severity Level: Low
+Reasoning: Minor moisture or surface-level issues detected
+
+Negative Findings:
+  • Skirting level dampness observed
+
+Positive Findings:
+  • Kitchen fixtures intact
+
+Associated Images: Photo_31, Photo_32
+
+MASTER BEDROOM BATHROOM
+----------------------------------------
+Severity Level: Low
+Reasoning: Minor moisture or surface-level issues detected
+
+Negative Findings:
+  • Tile hollowness detected
+  • Plumbing issues
+  • Joint degradation
+
+Positive Findings:
+  • Bathroom fixtures functional
+
+Associated Images: Photo_26, Photo_27, Photo_28, Photo_29, Photo_30
+
+PARKING AREA
+----------------------------------------
+Severity Level: High
+Reasoning: Significant structural or water-related issues identified
+
+Negative Findings:
+  • Seepage observed at ceiling below flat
+  • Water infiltration from above
+
+Positive Findings:
+  • Structure otherwise sound
+
+Associated Images: Photo_49, Photo_50, Photo_51, Photo_52
+
+COMMON BATHROOM
+----------------------------------------
+Severity Level: High
+Reasoning: Significant structural or water-related issues identified
+
+Negative Findings:
+  • Ceiling dampness observed
+  • Electrical outlet leakage
+  • Tile joint opening
+  • Tile hollowness
+
+Positive Findings:
+  • Plumbing system partially functional
+
+Associated Images: Photo_8, Photo_9, Photo_10, Photo_11, Photo_15, Photo_16, Photo_17, Photo_18, Photo_19, Photo_53, Photo_54, Photo_55, Photo_58, Photo_59, Photo_60, Photo_61, Photo_62, Photo_63, Photo_64
+
+================================================================================
+3. PROBABLE ROOT CAUSE ANALYSIS
+================================================================================
+Primary Cause: Water infiltration due to compromised waterproofing and/or structural sealing
+Confidence Level: High
+
+Secondary Causes:
+  • Concealed plumbing leakage
+  • Damaged tile grout and joint sealing
+  • External wall cracks and openings
+
+Contributing Factors:
+  • Moisture detected across 5 areas
+  • Tile joint degradation observed in bathrooms
+  • Potential age-related deterioration of building envelope
+
+================================================================================
+4. SEVERITY ASSESSMENT
+================================================================================
+Hall: Low - Minor moisture or surface-level issues detected
+Common Bedroom: High - Significant structural or water-related issues identified
+Master Bedroom: Critical - Multiple critical issues including structural concerns detected
+Kitchen: Low - Minor moisture or surface-level issues detected
+Master Bedroom Bathroom: Low - Minor moisture or surface-level issues detected
+Parking Area: High - Significant structural or water-related issues identified
+Common Bathroom: High - Significant structural or water-related issues identified
+
+================================================================================
+5. RECOMMENDED ACTIONS
+================================================================================
+
+IMMEDIATE:
+  • URGENT: Conduct detailed structural assessment of Master Bedroom
+  • Identify and stop water infiltration source in Master Bedroom
+  • Hire licensed contractor for emergency repairs in Master Bedroom
+
+WITHIN 30 DAYS:
+  • Regrout and reseal bathroom tiles in Common Bedroom
+  • Inspect concealed plumbing in Common Bedroom for leakage points
+  • Schedule comprehensive repair plan for Parking Area
+  • Regrout and reseal bathroom tiles in Common Bathroom
+  • Inspect concealed plumbing in Common Bathroom for leakage points
+  • Replace hollow/loose tiles in Common Bathroom
+
+PREVENTIVE:
+  • Establish regular maintenance schedule for bathrooms and wet areas
+  • Monitor tile grout conditions quarterly
+  • Check concealed plumbing for early signs of leakage
+  • Seal external wall cracks proactively
+  • Improve ventilation in moisture-prone areas
+
+================================================================================
+6. ADDITIONAL NOTES
+================================================================================
+Previous Structural Audit: No
+Previous Repair Work: No
+
+Thermal Imaging:
+  total_thermal_scans: 16
+  average_hotspot_temp: Not Available
+  average_coldspot_temp: Not Available
+  temperature_range: N/A°C - N/A°C
+  device_used: GTC 400 C Professional
+Data Quality Notes: Inspection and thermal data integrated successfully
+
+================================================================================
+7. MISSING OR UNCLEAR INFORMATION
+================================================================================
+  • Property age not provided in inspection report
+  • Detailed checklist items not fully documented
+  • External structural inspection details limited
+
+================================================================================
+END OF REPORT
+================================================================================
